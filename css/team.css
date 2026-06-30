@@ -14,12 +14,13 @@
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 64px 24px;
+    gap: 24px;
 }
 
 .team-item {
     background-color: #FFFFFF;
     border-radius: 0 0 4px 4px;
+    width: calc((100% - 3 * 24px) / 4);
 }
 
 .team-item-content {
