@@ -1,5 +1,5 @@
 .features {
-
+    padding: 120px 0;
 }
 
 .features-title {
@@ -7,7 +7,8 @@
 }
 
 .features-list {
-
+    display: flex;
+    gap: 72px 24px;
 }
 
 .features-item {
