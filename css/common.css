@@ -7,9 +7,14 @@ body {
     background-color: #FFFFFF;
     color: #2E2F42;
     letter-spacing: 0.02em;
-    min-height: 100vh;
     display: flex;
     flex-direction: column;
+    min-height: 100vh;
+
+}
+
+main {
+    flex-grow: 1;
 }
 
 h1, h2, h3, h4, h5, h6, p {
@@ -58,7 +63,7 @@ img {
     font-family: 'Raleway', sans-serif;
     font-size: 18px;
     font-weight: 700;
-    line-height: 1.33333;
+    line-height: 1.33;
     text-transform: uppercase;
     letter-spacing: 0.03em;
 }

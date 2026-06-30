@@ -5,7 +5,7 @@
 .portfolio-title {
     text-align: center;
     font-size: 36px;
-    line-height: 1.11111;
+    line-height: 1.11;
     margin-bottom: 72px;
 }
 
@@ -29,7 +29,6 @@
     flex-direction: column;
     gap: 8px;
     padding: 32px 16px;
-    height: 120px;
     border-bottom: 1px solid #E7E9FC;
     border-left: 1px solid #E7E9FC;
     border-right: 1px solid #E7E9FC;
